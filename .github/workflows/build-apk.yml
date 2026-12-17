@@ -22,7 +22,7 @@ jobs:
     steps:
       - name: Free disk space
         run: |
-          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift /usr/local/lib/android/sdk/ndk 2>/dev/null || true
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift 2>/dev/null || true
           df -h /
 
       - name: Checkout
@@ -37,13 +37,31 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install SDK packages
+      - name: Setup Android SDK
+        shell: bash
         run: |
-          sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
-          yes | sdkmanager --licenses || true
+          set -euo pipefail
+          {
+            ANDROID_SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+            mkdir -p "$ANDROID_SDK_ROOT"
+            if [ ! -x "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
+              echo "cmdline-tools/latest not found, downloading..."
+              rm -rf /tmp/clt && mkdir -p /tmp/clt
+              curl -fsSL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o /tmp/clt/clt.zip
+              unzip -q /tmp/clt/clt.zip -d /tmp/clt
+              mkdir -p "$ANDROID_SDK_ROOT/cmdline-tools"
+              rm -rf "$ANDROID_SDK_ROOT/cmdline-tools/latest"
+              mv /tmp/clt/cmdline-tools "$ANDROID_SDK_ROOT/cmdline-tools/latest"
+            fi
+            echo "ANDROID_HOME=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
+            echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
+            echo "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+            echo "$ANDROID_SDK_ROOT/platform-tools" >> "$GITHUB_PATH"
+            export PATH="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin:$PATH"
+            yes | sdkmanager --licenses || true
+            sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
+            sdkmanager --list_installed
+          } 2>&1 | tee sdk-setup.log
 
       - name: Restrict ABIs to ARM
         run: sed -i 's/abiFilters "armeabi-v7a", "arm64-v8a", "x86", "x86_64"/abiFilters "armeabi-v7a", "arm64-v8a"/' TMessagesProj_AppStandalone/build.gradle
@@ -55,6 +73,7 @@ jobs:
           ./gradlew --parallel :TMessagesProj_AppStandalone:assembleAfatStandalone --stacktrace 2>&1 | tee build-log.txt
 
       - name: Package artifacts
+        if: success()
         run: |
           mkdir -p ci-output
           APK=$(find TMessagesProj_AppStandalone/build/outputs/apk -name "*.apk" | head -n 1)
@@ -66,13 +85,28 @@ jobs:
           rm ci-output/app.apk
           {
             echo "== build report =="
-            tail -c 120000 build-log.txt
+            tail -c 120000 build-log.txt 2>/dev/null || true
             echo
             echo "== files =="
             ls -la ci-output/
           } > ci-output/report.txt
 
+      - name: Collect diagnostics
+        if: always()
+        run: |
+          mkdir -p ci-output
+          cp -f sdk-setup.log ci-output/ 2>/dev/null || true
+          if [ -f ci-output/report.txt ]; then
+            true
+          elif [ -f build-log.txt ]; then
+            tail -c 120000 build-log.txt > ci-output/report.txt
+          else
+            echo "build did not run; see sdk-setup.log" > ci-output/report.txt
+          fi
+          ls -la ci-output/ || true
+
       - name: Push artifacts to branch
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
