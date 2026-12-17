@@ -1,0 +1,1111 @@
+:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/java_audio_device_module.cc:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_java_audio_jni/JavaAudioDeviceModule_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/opensles_player.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/opensles_player.h:21:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/opensles_recorder.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/opensles_recorder.h:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/egl_base_10_impl.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_egl_jni/EglBase10Impl_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/builtin_audio_encoder_factory_factory.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_builtin_audio_codecs_jni/BuiltinAudioEncoderFactoryFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/builtin_audio_decoder_factory_factory.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_builtin_audio_codecs_jni/BuiltinAudioDecoderFactoryFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/java_i420_buffer.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/JavaI420Buffer_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/encoded_image.cc:24:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/EncodedImage_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/environment.cc:20:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_environment_jni/Environment_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/audio_record_jni.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/audio_record_jni.h:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/audio_record_jni.cc:26:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_java_audio_device_module_native_jni/WebRtcAudioRecord_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/audio_device_module.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/audio_device_module.h:20:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/audio_device/audio_device_module.cc:30:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_audio_device_module_base_jni/WebRtcAudioManager_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/logging/log_sink.cc:15:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_logging_jni/JNILogging_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/jni_common.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_base_jni/JniCommon_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/add_ice_candidate_observer.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/AddIceObserver_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/nv12_buffer.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/NV12Buffer_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/call_session_file_rotating_log_sink.cc:21:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/CallSessionFileRotatingLogSink_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/native_capturer_observer.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/NativeCapturerObserver_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/nv21_buffer.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/NV21Buffer_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/audio_track.cc:15:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/AudioTrack_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/h264_utils.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/H264Utils_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/crypto_options.cc:18:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/CryptoOptions_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/logging.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/rtc_base/base_java_jni/Logging_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/dtmf_sender.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/DtmfSender_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/data_channel.cc:24:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/DataChannel_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/media_stream_track.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/MediaStreamTrack_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/media_source.cc:14:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/MediaSource_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/media_stream.cc:20:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/MediaStream_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/ice_candidate.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/ice_candidate.h:22:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/ice_candidate.cc:18:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/IceCandidate_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/media_constraints.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/media_constraints.h:19:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/media_constraints.h:26:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/media_constraints.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/MediaConstraints_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/owned_factory_and_threads.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/owned_factory_and_threads.h:18:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_stats_collector_callback_wrapper.cc:27:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_external_classes_jni/BigInteger_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_stats_collector_callback_wrapper.cc:28:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RTCStatsCollectorCallback_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_stats_collector_callback_wrapper.cc:29:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RTCStatsReport_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_stats_collector_callback_wrapper.cc:30:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RTCStats_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 4 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_certificate.cc:23:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/DtlsFingerprint_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_certificate.cc:24:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RtcCertificatePem_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtc_certificate.cc:27:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/ice_candidate.h:22:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: 3 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtp_parameters.cc:21:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RtpParameters_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection.cc:28:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection.h:25:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection.cc:63:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/CandidatePairChangeEvent_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection.cc:64:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/IceCandidateErrorEvent_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection.cc:65:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/PeerConnection_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 4 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtp_capabilities.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RtpCapabilities_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtp_transceiver.cc:25:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RtpTransceiver_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtp_transceiver.cc:26:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_rtcerror_jni/RtcError_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection_factory.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection_factory.h:19:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/peer_connection_factory.cc:55:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/PeerConnectionFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtp_receiver.cc:20:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RtpReceiver_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/ssl_certificate_verifier_wrapper.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/SSLCertificateVerifier_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/session_description.cc:21:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/SessionDescription_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/rtp_sender.cc:23:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/RtpSender_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/scoped_java_ref_counted.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_base_jni/RefCounted_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/turn_customizer.cc:15:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/TurnCustomizer_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/software_video_decoder_factory.cc:18:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_software_video_decoder_factory_jni/SoftwareVideoDecoderFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/timestamp_aligner.cc:18:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/TimestampAligner_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/sdp_observer.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/sdp_observer.h:23:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/media_constraints.h:26:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/sdp_observer.cc:22:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/SdpObserver_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/stats_observer.cc:11:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/stats_observer.h:17:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/peer_connection_interface.h:85:
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device.h:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:71:12: warning: 'RecordedDataIsAvailable' is deprecated [-Wdeprecated-declarations]
+C/C++:    71 |     return RecordedDataIsAvailable(
+C/C++:       |            ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/api/audio/audio_device_defines.h:39:3: note: 'RecordedDataIsAvailable' has been explicitly marked deprecated here
+C/C++:    39 |   ABSL_DEPRECATE_AND_INLINE()
+C/C++:       |   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/third_party/absl/absl/base/macros.h:274:39: note: expanded from macro 'ABSL_DEPRECATE_AND_INLINE'
+C/C++:   274 | #define ABSL_DEPRECATE_AND_INLINE() [[deprecated]] ABSL_REFACTOR_INLINE
+C/C++:       |                                       ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/stats_observer.cc:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/StatsObserver_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/pc/stats_observer.cc:20:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_peerconnection_jni/StatsReport_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 3 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_codec_status.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoCodecStatus_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_codec_info.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoCodecInfo_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/software_video_encoder_factory.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_software_video_encoder_factory_jni/SoftwareVideoEncoderFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_decoder_fallback.cc:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoDecoderFallback_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_decoder_factory_wrapper.cc:21:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoDecoderFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_decoder_wrapper.cc:33:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoDecoderWrapper_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_decoder_wrapper.cc:34:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoDecoder_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/wrapped_native_i420_buffer.cc:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/WrappedNativeI420Buffer_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_encoder_fallback.cc:19:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoEncoderFallback_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_track.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoTrack_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_encoder_factory_wrapper.cc:25:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoEncoderFactory_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_frame.cc:24:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoFrame_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_sink.cc:17:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoSink_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_encoder_wrapper.cc:43:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoEncoderWrapper_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/video_encoder_wrapper.cc:44:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/VideoEncoder_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/yuv_helper.cc:15:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_video_jni/YuvHelper_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/vp9_codec.cc:15:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_libvpx_vp9_jni/LibvpxVp9Decoder_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/vp9_codec.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_libvpx_vp9_jni/LibvpxVp9Encoder_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/vp8_codec.cc:15:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_libvpx_vp8_jni/LibvpxVp8Decoder_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: In file included from /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc/sdk/android/src/jni/vp8_codec.cc:16:
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/voip/webrtc_jni_generated/sdk/android/generated_libvpx_vp8_jni/LibvpxVp8Encoder_jni.h:18:34: warning: unknown warning group '-Wunique-object-duplication', ignored [-Wunknown-warning-option]
+C/C++:    18 | #pragma clang diagnostic ignored "-Wunique-object-duplication"
+C/C++:       |                                  ^
+C/C++: 2 warnings generated.
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/ffmpeg_jni.cc:31:9: warning: '__STDC_CONSTANT_MACROS' macro redefined [-Wmacro-redefined]
+C/C++:    31 | #define __STDC_CONSTANT_MACROS
+C/C++:       |         ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/.cxx/RelWithDebInfo/4g4z86u2/x86_64/<command line>:42:9: note: previous definition is here
+C/C++:    42 | #define __STDC_CONSTANT_MACROS 1
+C/C++:       |         ^
+C/C++: 1 warning generated.
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:652:15: warning: variable length arrays in C++ are a Clang extension [-Wvla-cxx-extension]
+C/C++:   652 |     int stack[div * 4];
+C/C++:       |               ^~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:652:15: note: initializer of 'div' is not a constant expression
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:647:15: note: declared here
+C/C++:   647 |     const int div = radius + radius + 1;
+C/C++:       |               ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:655:14: warning: variable length arrays in C++ are a Clang extension [-Wvla-cxx-extension]
+C/C++:   655 |     int vmin[MAX(w, h)];
+C/C++:       |              ^~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/c_utils.h:21:19: note: expanded from macro 'MAX'
+C/C++:    21 | #define MAX(x, y) ((x) > (y)) ? (x) : (y)
+C/C++:       |                   ^~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:655:14: note: read of non-const variable 'w' is not allowed in a constant expression
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/c_utils.h:21:20: note: expanded from macro 'MAX'
+C/C++:    21 | #define MAX(x, y) ((x) > (y)) ? (x) : (y)
+C/C++:       |                    ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:633:9: note: declared here
+C/C++:   633 |     int w = info.width;
+C/C++:       |         ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:685:9: warning: variable 'yw' set but not used [-Wunused-but-set-variable]
+C/C++:   685 |     int yw = 0, yi = 0;
+C/C++:       |         ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:923:49: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+C/C++:   923 |             noise = (rand() - rand()) / 255.F / RAND_MAX;
+C/C++:       |                                               ~ ^~~~~~~~
+C/C++: /usr/local/lib/android/sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+C/C++:   132 | #define RAND_MAX 0x7fffffff
+C/C++:       |                  ^~~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/image.cpp:1075:38: warning: 'gatherPositions' has C-linkage specified, but returns incomplete type 'std::vector<std::pair<float, float>>' which could be incompatible with C [-Wreturn-type-c-linkage]
+C/C++:  1075 | std::vector<std::pair<float, float>> gatherPositions(std::vector<std::pair<float, float>> list, int phase) {
+C/C++:       |                                      ^
+C/C++: 5 warnings generated.
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:50:1: warning: typedef requires a name [-Wmissing-declarations]
+C/C++:    50 | typedef struct VideoInfo {
+C/C++:       | ^~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:143:10: warning: format string is not a string literal (potentially insecure) [-Wformat-security]
+C/C++:   143 |     LOGE(line);
+C/C++:       |          ^~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/c_utils.h:11:67: note: expanded from macro 'LOGE'
+C/C++:    11 | #define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
+C/C++:       |                                                                   ^~~~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:143:10: note: treat the string as an argument to avoid this
+C/C++:   143 |     LOGE(line);
+C/C++:       |          ^
+C/C++:       |          "%s", 
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/c_utils.h:11:67: note: expanded from macro 'LOGE'
+C/C++:    11 | #define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
+C/C++:       |                                                                   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:152:37: warning: format specifies type 'int' but the argument has type 'const enum AVPixelFormat *' [-Wformat]
+C/C++:   152 |         LOGE("available format %d", p);
+C/C++:       |                                ~~   ^
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/c_utils.h:11:67: note: expanded from macro 'LOGE'
+C/C++:    11 | #define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
+C/C++:       |                                                                   ^~~~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:416:86: warning: format specifies type 'long long' but the argument has type 'jlong' (aka 'long') [-Wformat]
+C/C++:   416 |             LOGE("can't open source file at offset %s (offset=%lld), %s", info->src, fileOffset, av_err2str(ret));
+C/C++:       |                                                               ~~~~                   ^~~~~~~~~~
+C/C++:       |                                                               %ld
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/c_utils.h:11:67: note: expanded from macro 'LOGE'
+C/C++:    11 | #define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
+C/C++:       |                                                                   ^~~~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:768:39: warning: '&&' within '||' [-Wlogical-op-parentheses]
+C/C++:   768 |     if (!(wantedWidth == frame->width && wantedHeight == frame->height || wantedWidth == frame->height && wantedHeight == frame->width)) {
+C/C++:       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:768:39: note: place parentheses around the '&&' expression to silence this warning
+C/C++:   768 |     if (!(wantedWidth == frame->width && wantedHeight == frame->height || wantedWidth == frame->height && wantedHeight == frame->width)) {
+C/C++:       |                                       ^
+C/C++:       |           (                                                           )
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:768:104: warning: '&&' within '||' [-Wlogical-op-parentheses]
+C/C++:   768 |     if (!(wantedWidth == frame->width && wantedHeight == frame->height || wantedWidth == frame->height && wantedHeight == frame->width)) {
+C/C++:       |                                                                        ~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:768:104: note: place parentheses around the '&&' expression to silence this warning
+C/C++:   768 |     if (!(wantedWidth == frame->width && wantedHeight == frame->height || wantedWidth == frame->height && wantedHeight == frame->width)) {
+C/C++:       |                                                                                                        ^                              
+C/C++:       |                                                                           (                                                           )
+C/C++: /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/jni/gifvideo.cpp:146:27: warning: unused function 'get_format' [-Wunused-function]
+C/C++:   146 | static enum AVPixelFormat get_format(AVCodecContext *ctx,
+C/C++:       |                           ^~~~~~~~~~
+C/C++: 7 warnings generated.
+
+> Task :TMessagesProj:mergeStandaloneJniLibFolders
+> Task :TMessagesProj:prepareStandaloneArtProfile
+> Task :TMessagesProj:mergeStandaloneNativeLibs
+> Task :TMessagesProj_AppStandalone:mergeAfatStandaloneArtProfile
+> Task :TMessagesProj:generateStandaloneBuildConfig
+> Task :TMessagesProj:generateStandaloneLocalizationUtilsJava
+> Task :TMessagesProj:copyStandaloneJniLibsProjectOnly
+> Task :TMessagesProj:compileStandaloneAidl
+> Task :TMessagesProj:generateStandaloneResources
+> Task :TMessagesProj_AppStandalone:expandAfatStandaloneL8ArtProfileWildcards
+> Task :TMessagesProj:packageStandaloneResources
+> Task :TMessagesProj:processStandaloneNavigationResources
+> Task :TMessagesProj:javaPreCompileStandalone
+> Task :TMessagesProj:mapStandaloneSourceSetPaths
+> Task :TMessagesProj:parseStandaloneLocalResources
+> Task :TMessagesProj:generateStandaloneRFile
+> Task :TMessagesProj:compileStandaloneKotlin NO-SOURCE
+
+> Task :TMessagesProj_AppStandalone:mergeAfatStandaloneResources
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4445:4: Multiple substitutions specified in non-positional format of string resource string/Gift2ActiveAuctionsActiveBidActive. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4448:4: Multiple substitutions specified in non-positional format of string resource string/Gift2ActiveAuctionsActiveRound. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4499:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionInfo2_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4500:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionInfo2_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4503:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionInfoLearnMore2_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4504:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionInfoLearnMore2_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4505:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionInfo_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4506:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionInfo_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4551:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AuctionsChangeRecipient2. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4561:4: Multiple substitutions specified in non-positional format of string resource string/Gift2AveragePriceHint. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4686:4: Multiple substitutions specified in non-positional format of string resource string/Gift2InfoOutConverted_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4687:4: Multiple substitutions specified in non-positional format of string resource string/Gift2InfoOutConverted_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4990:4: Multiple substitutions specified in non-positional format of string resource string/GiftAuctionInfo1Text_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:4991:4: Multiple substitutions specified in non-positional format of string resource string/GiftAuctionInfo1Text_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:5098:4: Multiple substitutions specified in non-positional format of string resource string/GiftOfferPayMulti. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:7025:4: Multiple substitutions specified in non-positional format of string resource string/NotificationTopicExceptionsDesctription_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:7026:4: Multiple substitutions specified in non-positional format of string resource string/NotificationTopicExceptionsDesctription_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:9720:4: Multiple substitutions specified in non-positional format of string resource string/StarRatingDescription1. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:9721:4: Multiple substitutions specified in non-positional format of string resource string/StarRatingDescription2. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:9722:4: Multiple substitutions specified in non-positional format of string resource string/StarRatingDescription3. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10133:4: Multiple substitutions specified in non-positional format of string resource string/StoryAddedToAlbumTitle_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10134:4: Multiple substitutions specified in non-positional format of string resource string/StoryAddedToAlbumTitle_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10345:4: Multiple substitutions specified in non-positional format of string resource string/StoryRemovedFromAlbumTitle_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10346:4: Multiple substitutions specified in non-positional format of string resource string/StoryRemovedFromAlbumTitle_other. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10418:4: Multiple substitutions specified in non-positional format of string resource string/SuggestAPostBelowSubtitleStarsAndTime. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10472:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin1. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10473:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin1PastSimple. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10475:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin2. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10476:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin3Stars. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10477:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin3TON. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10478:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin4Stars. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10479:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedAdmin4TON. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10480:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedUser1. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10481:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedUser1PastSimple. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10484:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedUser3Stars. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10485:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedUser3TON. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10486:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedUser4Stars. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10487:4: Multiple substitutions specified in non-positional format of string resource string/SuggestionAgreementReachedUser4TON. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10918:4: Multiple substitutions specified in non-positional format of string resource string/UnconfirmedAuthMultipleFrom_one. Did you mean to add the formatted="false" attribute?
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/build/intermediates/packaged_res/standalone/packageStandaloneResources/values/values.xml:10919:4: Multiple substitutions specified in non-positional format of string resource string/UnconfirmedAuthMultipleFrom_other. Did you mean to add the formatted="false" attribute?
+
+> Task :TMessagesProj:compileStandaloneLibraryResources
+> Task :TMessagesProj_AppStandalone:mergeAfatStandaloneNativeLibs
+> Task :TMessagesProj_AppStandalone:processAfatStandaloneNavigationResources
+> Task :TMessagesProj_AppStandalone:parseAfatStandaloneLocalResources
+> Task :TMessagesProj_AppStandalone:compileAfatStandaloneNavigationResources
+> Task :TMessagesProj_AppStandalone:generateAfatStandaloneRFile
+> Task :TMessagesProj_AppStandalone:stripAfatStandaloneDebugSymbols
+> Task :TMessagesProj_AppStandalone:extractAfatStandaloneNativeDebugMetadata
+
+> Task :TMessagesProj:compileStandaloneJavaWithJavac
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:29: error: cannot find symbol
+public class EmergencyModeActivity extends BaseFragment {
+                                           ^
+  symbol: class BaseFragment
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:4993: error: no suitable method found for presentFragment(EmergencyModeActivity)
+                presentFragment(new EmergencyModeActivity());
+                ^
+    method BaseFragment.presentFragment(BaseFragment) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to BaseFragment)
+    method BaseFragment.presentFragment(NavigationParams) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to NavigationParams)
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:15623: error: no suitable method found for presentFragment(EmergencyModeActivity)
+                    new SearchResult(1010, getString(R.string.EmergencyMode), null, R.drawable.msg2_block2, () -> f.presentFragment(new EmergencyModeActivity())),
+                                                                                                                   ^
+    method BaseFragment.presentFragment(BaseFragment) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to BaseFragment)
+    method BaseFragment.presentFragment(NavigationParams) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to NavigationParams)
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/INavigationLayout.java:316: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+        default boolean needPresentFragment(BaseFragment fragment, boolean removeLast, boolean forceWithoutAnimation, INavigationLayout layout) {
+                        ^
+
+> Task :TMessagesProj_AppStandalone:mergeAfatStandaloneNativeDebugMetadata
+
+> Task :TMessagesProj:compileStandaloneJavaWithJavac
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:36: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:48: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:50: error: cannot find symbol
+        setHasOwnBackground(true);
+        ^
+  symbol:   method setHasOwnBackground(boolean)
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:52: error: cannot find symbol
+        simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        ^
+  symbol:   variable simpleActionBar
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:53: error: cannot find symbol
+        simpleActionBar.setTitle(LocaleController.getString(R.string.EmergencyMode));
+        ^
+  symbol:   variable simpleActionBar
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:58: error: cannot find symbol
+                    finishFragment();
+                    ^
+  symbol: method finishFragment()
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:54: error: cannot find symbol
+        simpleActionBar.setActionBarMenuOnItemClick(new ActionBar.ActionBarMenuOnItemClick() {
+        ^
+  symbol:   variable simpleActionBar
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:63: error: cannot find symbol
+        fragmentView = new FrameLayout(context);
+        ^
+  symbol:   variable fragmentView
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:64: error: cannot find symbol
+        FrameLayout frameLayout = (FrameLayout) fragmentView;
+                                                ^
+  symbol:   variable fragmentView
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:92: error: cannot find symbol
+        getNotificationCenter().postNotificationName(NotificationCenter.updateInterfaces, MessagesController.UPDATE_MASK_ALL);
+        ^
+  symbol:   method getNotificationCenter()
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:93: error: cannot find symbol
+        getNotificationCenter().postNotificationName(NotificationCenter.mainUserInfoChanged);
+        ^
+  symbol:   method getNotificationCenter()
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:94: error: cannot find symbol
+        getNotificationCenter().postNotificationName(NotificationCenter.reloadDialogPhotos);
+        ^
+  symbol:   method getNotificationCenter()
+  location: class EmergencyModeActivity
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+15 errors
+1 warning
+
+> Task :TMessagesProj:compileStandaloneJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///home/runner/work/Telegram-Android/Telegram-Android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':TMessagesProj:compileStandaloneJavaWithJavac' (registered by plugin 'com.android.internal.library').
+> Compilation failed; see the compiler output below.
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:29: error: cannot find symbol
+  public class EmergencyModeActivity extends BaseFragment {
+                                             ^
+    symbol: class BaseFragment
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:4993: error: no suitable method found for presentFragment(EmergencyModeActivity)
+                  presentFragment(new EmergencyModeActivity());
+                  ^
+      method BaseFragment.presentFragment(BaseFragment) is not applicable
+        (argument mismatch; EmergencyModeActivity cannot be converted to BaseFragment)
+      method BaseFragment.presentFragment(NavigationParams) is not applicable
+        (argument mismatch; EmergencyModeActivity cannot be converted to NavigationParams)
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:15623: error: no suitable method found for presentFragment(EmergencyModeActivity)
+                      new SearchResult(1010, getString(R.string.EmergencyMode), null, R.drawable.msg2_block2, () -> f.presentFragment(new EmergencyModeActivity())),
+                                                                                                                     ^
+      method BaseFragment.presentFragment(BaseFragment) is not applicable
+        (argument mismatch; EmergencyModeActivity cannot be converted to BaseFragment)
+      method BaseFragment.presentFragment(NavigationParams) is not applicable
+        (argument mismatch; EmergencyModeActivity cannot be converted to NavigationParams)
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/INavigationLayout.java:316: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+          default boolean needPresentFragment(BaseFragment fragment, boolean removeLast, boolean forceWithoutAnimation, INavigationLayout layout) {
+                          ^
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:36: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:48: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:50: error: cannot find symbol
+          setHasOwnBackground(true);
+          ^
+    symbol:   method setHasOwnBackground(boolean)
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:52: error: cannot find symbol
+          simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+          ^
+    symbol:   variable simpleActionBar
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:53: error: cannot find symbol
+          simpleActionBar.setTitle(LocaleController.getString(R.string.EmergencyMode));
+          ^
+    symbol:   variable simpleActionBar
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:58: error: cannot find symbol
+                      finishFragment();
+                      ^
+    symbol: method finishFragment()
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:54: error: cannot find symbol
+          simpleActionBar.setActionBarMenuOnItemClick(new ActionBar.ActionBarMenuOnItemClick() {
+          ^
+    symbol:   variable simpleActionBar
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:63: error: cannot find symbol
+          fragmentView = new FrameLayout(context);
+          ^
+    symbol:   variable fragmentView
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:64: error: cannot find symbol
+          FrameLayout frameLayout = (FrameLayout) fragmentView;
+                                                  ^
+    symbol:   variable fragmentView
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:92: error: cannot find symbol
+          getNotificationCenter().postNotificationName(NotificationCenter.updateInterfaces, MessagesController.UPDATE_MASK_ALL);
+          ^
+    symbol:   method getNotificationCenter()
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:93: error: cannot find symbol
+          getNotificationCenter().postNotificationName(NotificationCenter.mainUserInfoChanged);
+          ^
+    symbol:   method getNotificationCenter()
+    location: class EmergencyModeActivity
+  /home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:94: error: cannot find symbol
+          getNotificationCenter().postNotificationName(NotificationCenter.reloadDialogPhotos);
+          ^
+    symbol:   method getNotificationCenter()
+    location: class EmergencyModeActivity
+  Note: Some input files use or override a deprecated API.
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Some input files use unchecked or unsafe operations.
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  15 errors
+  1 warning
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':TMessagesProj:compileStandaloneJavaWithJavac' (registered by plugin 'com.android.internal.library').
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.lambda$doExecute$1(DefaultTaskNodeExecutor.java:367)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.doExecute(DefaultTaskNodeExecutor.java:365)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeTrackingTaskIdentity(DefaultTaskNodeExecutor.java:332)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeFinalizingProperties(DefaultTaskNodeExecutor.java:318)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeSkippingWithNoActions(DefaultTaskNodeExecutor.java:289)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeSkippingOnlyIf(DefaultTaskNodeExecutor.java:272)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeCatchingFailures(DefaultTaskNodeExecutor.java:228)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeWithFallbackOperationId(DefaultTaskNodeExecutor.java:197)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeWithLifecycle(DefaultTaskNodeExecutor.java:171)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.access$000(DefaultTaskNodeExecutor.java:67)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor$1.run(DefaultTaskNodeExecutor.java:136)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.execute(DefaultTaskNodeExecutor.java:133)
+	at org.gradle.execution.plan.LocalTaskNode.execute(LocalTaskNode.java:229)
+	at org.gradle.execution.DefaultBuildWorkExecutor.lambda$executePlan$0(DefaultBuildWorkExecutor.java:153)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.lambda$execute$0(DefaultPlanExecutor.java:476)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:475)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:392)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:65)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:29: error: cannot find symbol
+public class EmergencyModeActivity extends BaseFragment {
+                                           ^
+  symbol: class BaseFragment
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:4993: error: no suitable method found for presentFragment(EmergencyModeActivity)
+                presentFragment(new EmergencyModeActivity());
+                ^
+    method BaseFragment.presentFragment(BaseFragment) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to BaseFragment)
+    method BaseFragment.presentFragment(NavigationParams) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to NavigationParams)
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:15623: error: no suitable method found for presentFragment(EmergencyModeActivity)
+                    new SearchResult(1010, getString(R.string.EmergencyMode), null, R.drawable.msg2_block2, () -> f.presentFragment(new EmergencyModeActivity())),
+                                                                                                                   ^
+    method BaseFragment.presentFragment(BaseFragment) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to BaseFragment)
+    method BaseFragment.presentFragment(NavigationParams) is not applicable
+      (argument mismatch; EmergencyModeActivity cannot be converted to NavigationParams)
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/INavigationLayout.java:316: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+        default boolean needPresentFragment(BaseFragment fragment, boolean removeLast, boolean forceWithoutAnimation, INavigationLayout layout) {
+                        ^
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:36: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:48: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:50: error: cannot find symbol
+        setHasOwnBackground(true);
+        ^
+  symbol:   method setHasOwnBackground(boolean)
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:52: error: cannot find symbol
+        simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        ^
+  symbol:   variable simpleActionBar
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:53: error: cannot find symbol
+        simpleActionBar.setTitle(LocaleController.getString(R.string.EmergencyMode));
+        ^
+  symbol:   variable simpleActionBar
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:58: error: cannot find symbol
+                    finishFragment();
+                    ^
+  symbol: method finishFragment()
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:54: error: cannot find symbol
+        simpleActionBar.setActionBarMenuOnItemClick(new ActionBar.ActionBarMenuOnItemClick() {
+        ^
+  symbol:   variable simpleActionBar
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:63: error: cannot find symbol
+        fragmentView = new FrameLayout(context);
+        ^
+  symbol:   variable fragmentView
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:64: error: cannot find symbol
+        FrameLayout frameLayout = (FrameLayout) fragmentView;
+                                                ^
+  symbol:   variable fragmentView
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:92: error: cannot find symbol
+        getNotificationCenter().postNotificationName(NotificationCenter.updateInterfaces, MessagesController.UPDATE_MASK_ALL);
+        ^
+  symbol:   method getNotificationCenter()
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:93: error: cannot find symbol
+        getNotificationCenter().postNotificationName(NotificationCenter.mainUserInfoChanged);
+        ^
+  symbol:   method getNotificationCenter()
+  location: class EmergencyModeActivity
+/home/runner/work/Telegram-Android/Telegram-Android/TMessagesProj/src/main/java/org/telegram/ui/EmergencyModeActivity.java:94: error: cannot find symbol
+        getNotificationCenter().postNotificationName(NotificationCenter.reloadDialogPhotos);
+        ^
+  symbol:   method getNotificationCenter()
+  location: class EmergencyModeActivity
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+15 errors
+1 warning
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:88)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:49)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:46)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:36)
+	at org.gradle.jvm.toolchain.internal.DefaultToolchainJavaCompiler.execute(DefaultToolchainJavaCompiler.java:57)
+	at org.gradle.api.tasks.compile.JavaCompile.lambda$createToolchainCompiler$0(JavaCompile.java:213)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompiler.execute(CleaningJavaCompiler.java:53)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalCompilerFactory.lambda$createRebuildAllCompiler$0(IncrementalCompilerFactory.java:55)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:70)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:44)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:66)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$CompileOperation.call(CompileJavaBuildOperationReportingCompiler.java:78)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$CompileOperation.call(CompileJavaBuildOperationReportingCompiler.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler.execute(CompileJavaBuildOperationReportingCompiler.java:49)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:231)
+	at org.gradle.api.tasks.compile.JavaCompile.performIncrementalCompilation(JavaCompile.java:172)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:157)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:274)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:259)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:242)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:225)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:191)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:167)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:137)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:134)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:134)
+	at org.gradle.internal.execution.steps.ExecuteStep$Mutable.execute(ExecuteStep.java:80)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:39)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:42)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:24)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:76)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:70)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:32)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:69)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:37)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:78)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:64)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:104)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateStep.java:64)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNonEmptySources(SkipEmptyMutableWorkStep.java:210)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:90)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:53)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$executeMutable$0(AssignMutableWorkspaceStep.java:34)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:320)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:30)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:21)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.doExecute(DefaultTaskNodeExecutor.java:364)
+	... 25 more
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 40m 45s
+344 actionable tasks: 344 executed
