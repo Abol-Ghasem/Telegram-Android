@@ -6555,6 +6555,9 @@ public class MessagesController extends BaseController implements NotificationCe
             if (count == lastLoadCount && offset == lastLoadOffset) {
                 return;
             }
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                return;
+            }
 
             loading = true;
             lastLoadOffset = offset;
@@ -6706,6 +6709,9 @@ public class MessagesController extends BaseController implements NotificationCe
         }
 
         public void loadCache() {
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                return;
+            }
             getMessagesStorage().getStorageQueue().postRunnable(() -> {
                 SQLiteDatabase database = getMessagesStorage().getDatabase();
                 SQLiteCursor cursor = null;

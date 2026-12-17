@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="EmergencyMode">حالت فوق‌العاده اضطراری</string>
+    <string name="EmergencyModeDisableProfilePhotos">خاموشی درخواست پروفایل‌ها</string>
+    <string name="EmergencyModeDisableProfilePhotosInfo">با فعال بودن این گزینه، تلگرام هیچ درخواستی برای دریافت عکس پروفایل از سرورها نمی‌فرستد و عکس‌ها را نمایش نمی‌دهد. به جای عکس، حرف نمایش داده می‌شود.</string>
+</resources>

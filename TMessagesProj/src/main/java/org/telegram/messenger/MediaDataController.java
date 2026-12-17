@@ -5103,12 +5103,12 @@ public class MediaDataController extends BaseController {
 
                     if (user != null) {
                         name = ContactsController.formatName(user.first_name, user.last_name);
-                        if (user.photo != null) {
+                        if (user.photo != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                             photo = user.photo.photo_small;
                         }
                     } else {
                         name = chat.title;
-                        if (chat.photo != null) {
+                        if (chat.photo != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                             photo = chat.photo.photo_small;
                         }
                     }
@@ -5731,7 +5731,7 @@ public class MediaDataController extends BaseController {
             if (user != null) {
                 if (type == SHORTCUT_TYPE_ATTACHED_BOT) {
                     name = UserObject.getUserName(MessagesController.getInstance(currentAccount).getUser(dialogId));
-                    if (user.photo != null) {
+                    if (user.photo != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                         photo = user.photo.photo_small;
                     }
                 } else if (UserObject.isReplyUser(user)) {
@@ -5742,13 +5742,13 @@ public class MediaDataController extends BaseController {
                     overrideAvatar = true;
                 } else {
                     name = ContactsController.formatName(user.first_name, user.last_name);
-                    if (user.photo != null) {
+                    if (user.photo != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                         photo = user.photo.photo_small;
                     }
                 }
             } else {
                 name = chat.title;
-                if (chat.photo != null) {
+                if (chat.photo != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                     photo = chat.photo.photo_small;
                 }
             }

@@ -167,6 +167,7 @@ import org.telegram.messenger.ChatObject;
 import org.telegram.messenger.ContactsController;
 import org.telegram.messenger.DialogObject;
 import org.telegram.messenger.DownloadController;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.Emoji;
 import org.telegram.messenger.FileLoader;
 import org.telegram.messenger.FileLog;
@@ -4292,6 +4293,9 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
         } else if (id == NotificationCenter.dialogPhotosUpdate) {
             MessagesController.DialogPhotos dialogPhotos = (MessagesController.DialogPhotos) args[0];
             if (avatarsDialogId == dialogPhotos.dialogId) {
+                if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                    return;
+                }
                 this.dialogPhotos = dialogPhotos;
                 int setToImage = -1;
                 ArrayList<TLRPC.Photo> photos = new ArrayList<>(dialogPhotos.photos);
@@ -17177,14 +17181,23 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
     }
 
     public boolean openPhoto(final TLRPC.FileLocation fileLocation, final PhotoViewerProvider provider) {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return false;
+        }
         return openPhoto(null, fileLocation, null, null, null, null, null, 0, provider, null, 0, 0, 0, true, null, null);
     }
 
     public boolean openPhotoWithVideo(final TLRPC.FileLocation fileLocation, ImageLocation videoLocation, final PhotoViewerProvider provider) {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return false;
+        }
         return openPhoto(null, fileLocation, null, videoLocation, null, null, null, 0, provider, null, 0, 0, 0, true, null, null);
     }
 
     public boolean openPhotoWithVideo(final TLRPC.FileLocation fileLocation, ImageLocation imageLocation, ImageLocation videoLocation, final PhotoViewerProvider provider) {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return false;
+        }
         return openPhoto(null, fileLocation, imageLocation, videoLocation, null, null, null, 0, provider, null, 0, 0, 0, true, null, null);
     }
 

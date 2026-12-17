@@ -25,6 +25,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.DocumentObject;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.Emoji;
 import org.telegram.messenger.FileLog;
 import org.telegram.messenger.FileLoader;
@@ -213,11 +214,11 @@ public class ReactedUserHolderView extends FrameLayout implements Theme.Colorabl
 
         Drawable thumb = avatarDrawable;
         if (user != null) {
-            if (user.photo != null && user.photo.strippedBitmap != null) {
+            if (user.photo != null && user.photo.strippedBitmap != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                 thumb = user.photo.strippedBitmap;
             }
         } else {
-            if (chat.photo != null && chat.photo.strippedBitmap != null) {
+            if (chat.photo != null && chat.photo.strippedBitmap != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                 thumb = chat.photo.strippedBitmap;
             }
         }

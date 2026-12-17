@@ -114,7 +114,7 @@ class ChatsRemoteViewsFactory implements RemoteViewsService.RemoteViewsFactory {
                 } else {
                     name = ContactsController.formatName(user.first_name, user.last_name);
                 }
-                if (!UserObject.isReplyUser(user) && !UserObject.isUserSelf(user) && user.photo != null && user.photo.photo_small != null && user.photo.photo_small.volume_id != 0 && user.photo.photo_small.local_id != 0) {
+                if (!UserObject.isReplyUser(user) && !UserObject.isUserSelf(user) && user.photo != null && user.photo.photo_small != null && user.photo.photo_small.volume_id != 0 && user.photo.photo_small.local_id != 0 && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                     photoPath = user.photo.photo_small;
                 }
             }
@@ -125,13 +125,13 @@ class ChatsRemoteViewsFactory implements RemoteViewsService.RemoteViewsFactory {
                     name = ForumUtilities.getMonoForumTitle(accountInstance.getCurrentAccount(), chat);
                     TLRPC.Chat mfChat = accountInstance.getMessagesController().getChat(chat.linked_monoforum_id);
                     if (mfChat != null) {
-                        if (mfChat.photo != null && mfChat.photo.photo_small != null && mfChat.photo.photo_small.volume_id != 0 && mfChat.photo.photo_small.local_id != 0) {
+                        if (mfChat.photo != null && mfChat.photo.photo_small != null && mfChat.photo.photo_small.volume_id != 0 && mfChat.photo.photo_small.local_id != 0 && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                             photoPath = mfChat.photo.photo_small;
                         }
                     }
                 } else {
                     name = chat.title;
-                    if (chat.photo != null && chat.photo.photo_small != null && chat.photo.photo_small.volume_id != 0 && chat.photo.photo_small.local_id != 0) {
+                    if (chat.photo != null && chat.photo.photo_small != null && chat.photo.photo_small.volume_id != 0 && chat.photo.photo_small.local_id != 0 && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                         photoPath = chat.photo.photo_small;
                     }
                 }

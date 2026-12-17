@@ -294,6 +294,9 @@ public class MusicPlayerService extends Service implements NotificationCenter.No
 
 
     private Bitmap getAvatarBitmap(TLObject userOrChat, boolean big, boolean tryLoad) {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return null;
+        }
         int size = big ? 600 : 100;
         Bitmap bitmap = null;
         try {

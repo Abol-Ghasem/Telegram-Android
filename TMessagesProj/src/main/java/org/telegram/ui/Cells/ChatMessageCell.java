@@ -119,6 +119,7 @@ import org.telegram.messenger.ContactsController;
 import org.telegram.messenger.DialogObject;
 import org.telegram.messenger.DocumentObject;
 import org.telegram.messenger.DownloadController;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.Emoji;
 import org.telegram.messenger.FileLoader;
 import org.telegram.messenger.FileLog;
@@ -8005,11 +8006,11 @@ public class ChatMessageCell extends BaseCell implements SeekBar.SeekBarDelegate
                         if (peerPhoto instanceof TLRPC.User) {
                             TLRPC.UserProfilePhoto userProfilePhoto = ((TLRPC.User) peerPhoto).photo;
                             photoParentObject = userProfilePhoto;
-                            currentPhotoObjectThumbStripped = userProfilePhoto.strippedBitmap;
+                            currentPhotoObjectThumbStripped = EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS) ? null : userProfilePhoto.strippedBitmap;
                         } else if (peerPhoto instanceof TLRPC.Chat) {
                             TLRPC.ChatPhoto chatPhoto = ((TLRPC.Chat) peerPhoto).photo;
                             photoParentObject = chatPhoto;
-                            currentPhotoObjectThumbStripped = chatPhoto.strippedBitmap;
+                            currentPhotoObjectThumbStripped = EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS) ? null : chatPhoto.strippedBitmap;
                         }
                     } else if (photo != null) {
                         boolean isPhoto = type != null && type.equals("photo");

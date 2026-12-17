@@ -4697,7 +4697,7 @@ public class NotificationsController extends BaseController implements Notificat
 
             if (largeBitmap != null) {
                 mBuilder.setLargeIcon(largeBitmap);
-            } else if (photoPath != null) {
+            } else if (photoPath != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                 BitmapDrawable img = ImageLoader.getInstance().getImageFromMemory(photoPath, null, "50_50");
                 if (img != null) {
                     mBuilder.setLargeIcon(img.getBitmap());
@@ -5185,7 +5185,7 @@ public class NotificationsController extends BaseController implements Notificat
                 canReply = false;
             }
 
-            if (photoPath != null) {
+            if (photoPath != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                 avatarFile = getFileLoader().getPathToAttach(photoPath, true);
                 if (Build.VERSION.SDK_INT < 28) {
                     BitmapDrawable img = ImageLoader.getInstance().getImageFromMemory(photoPath, null, "50_50");
@@ -5928,6 +5928,9 @@ public class NotificationsController extends BaseController implements Notificat
     }
 
     public static Bitmap loadMultipleAvatars(ArrayList<Object> avatars) {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return null;
+        }
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P || avatars == null || avatars.size() == 0) {
             return null;
         }

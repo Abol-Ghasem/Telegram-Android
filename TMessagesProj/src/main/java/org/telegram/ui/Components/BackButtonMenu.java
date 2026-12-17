@@ -18,6 +18,7 @@ import androidx.core.content.ContextCompat;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.ImageLocation;
 import org.telegram.messenger.LocaleController;
 import org.telegram.messenger.MessagesController;
@@ -127,7 +128,7 @@ public class BackButtonMenu {
             } else if (chat != null) {
                 hadDialogs = true;
                 avatarDrawable.setInfo(thisFragment.getCurrentAccount(), chat);
-                if (chat.photo != null && chat.photo.strippedBitmap != null) {
+                if (chat.photo != null && chat.photo.strippedBitmap != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                     thumb = chat.photo.strippedBitmap;
                 }
                 imageView.setImage(ImageLocation.getForChat(thisFragment.getCurrentAccount(), chat, ImageLocation.TYPE_SMALL), "50_50", thumb, chat);
@@ -135,7 +136,7 @@ public class BackButtonMenu {
             } else if (user != null) {
                 hadDialogs = true;
                 String name;
-                if (user.photo != null && user.photo.strippedBitmap != null) {
+                if (user.photo != null && user.photo.strippedBitmap != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                     thumb = user.photo.strippedBitmap;
                 }
                 if (pDialog.activity == ChatActivity.class && UserObject.isUserSelf(user)) {

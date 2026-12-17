@@ -12175,4 +12175,8 @@
     <string name="AdsInfoCompactLaunchTitle">Easy to Launch</string>
     <string name="AdsInfoCompactLaunchText">Anyone can launch ads — even with minimal budgets.</string>
     <string name="AdsInfoCompactButton">Launch your Ad</string>
+    <!-- [EMERGENCY-MODE] -->
+    <string name="EmergencyMode">Ultra Emergency Mode</string>
+    <string name="EmergencyModeDisableProfilePhotos">Disable profile photo requests</string>
+    <string name="EmergencyModeDisableProfilePhotosInfo">When enabled, Telegram will not request profile photos from servers and will not display them. A letter avatar is shown instead.</string>
 </resources>

@@ -36,6 +36,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import org.telegram.messenger.AndroidUtilities;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.FileLoader;
 import org.telegram.messenger.ImageLoader;
 import org.telegram.messenger.ImageLocation;
@@ -82,6 +83,9 @@ public class AvatarPreviewer {
     }
 
     public static boolean canPreview(Data data) {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return false;
+        }
         return data != null && (data.imageLocation != null || data.thumbImageLocation != null);
     }
 
@@ -94,6 +98,9 @@ public class AvatarPreviewer {
         Objects.requireNonNull(parentContainer);
         Objects.requireNonNull(data);
         Objects.requireNonNull(callback);
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return;
+        }
 
         final Context context = parentContainer.getContext();
 
@@ -198,6 +205,9 @@ public class AvatarPreviewer {
     public static class Data {
 
         public static Data of(TLRPC.User user, int classGuid, MenuItem... menuItems) {
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                return new Data(null, null, null, null, null, null, null, null, user, menuItems, null);
+            }
             final ImageLocation imageLocation = ImageLocation.getForUserOrChat(user, ImageLocation.TYPE_BIG);
             final ImageLocation thumbImageLocation = ImageLocation.getForUserOrChat(user, ImageLocation.TYPE_SMALL);
             final String thumbFilter = thumbImageLocation != null && thumbImageLocation.photoSize instanceof TLRPC.TL_photoStrippedSize ? "b" : null;
@@ -206,6 +216,9 @@ public class AvatarPreviewer {
         }
 
         public static Data of(TLRPC.User user, TLRPC.UserFull userFull, MenuItem... menuItems) {
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                return new Data(null, null, null, null, null, null, null, null, userFull.user, menuItems, null);
+            }
             ImageLocation imageLocation = ImageLocation.getForUserOrChat(userFull.user, ImageLocation.TYPE_BIG);
             if (imageLocation == null && userFull.profile_photo != null) {
                 imageLocation = ImageLocation.getForPhoto(FileLoader.getClosestPhotoSizeWithSize(userFull.profile_photo.sizes, 500), userFull.profile_photo);
@@ -228,6 +241,9 @@ public class AvatarPreviewer {
         }
 
         public static Data of(TLRPC.Chat chat, int classGuid, MenuItem... menuItems) {
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                return new Data(null, null, null, null, null, null, null, null, chat, menuItems, null);
+            }
             final ImageLocation imageLocation = ImageLocation.getForUserOrChat(chat, ImageLocation.TYPE_BIG);
             final ImageLocation thumbImageLocation = ImageLocation.getForUserOrChat(chat, ImageLocation.TYPE_SMALL);
             final String thumbFilter = thumbImageLocation != null && thumbImageLocation.photoSize instanceof TLRPC.TL_photoStrippedSize ? "b" : null;
@@ -236,6 +252,9 @@ public class AvatarPreviewer {
         }
 
         public static Data of(TLRPC.Chat chat, TLRPC.ChatFull chatFull, MenuItem... menuItems) {
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                return new Data(null, null, null, null, null, null, null, null, chat, menuItems, null);
+            }
             final ImageLocation imageLocation = ImageLocation.getForUserOrChat(chat, ImageLocation.TYPE_BIG);
             final ImageLocation thumbImageLocation = ImageLocation.getForUserOrChat(chat, ImageLocation.TYPE_SMALL);
             final String thumbFilter = thumbImageLocation != null && thumbImageLocation.photoSize instanceof TLRPC.TL_photoStrippedSize ? "b" : null;

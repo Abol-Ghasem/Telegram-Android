@@ -37,6 +37,7 @@ import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;
 import org.telegram.messenger.ContactsController;
 import org.telegram.messenger.DialogObject;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.Emoji;
 import org.telegram.messenger.ImageLocation;
 import org.telegram.messenger.ImageReceiver;
@@ -861,7 +862,7 @@ public class ProfileSearchCell extends BaseCell implements NotificationCenter.No
                 Drawable thumb = avatarDrawable;
                 if (user.photo != null) {
                     photo = user.photo.photo_small;
-                    if (user.photo.strippedBitmap != null) {
+                    if (user.photo.strippedBitmap != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                         thumb = user.photo.strippedBitmap;
                     }
                 }
@@ -871,7 +872,7 @@ public class ProfileSearchCell extends BaseCell implements NotificationCenter.No
             Drawable thumb = avatarDrawable;
             if (chat.photo != null) {
                 photo = chat.photo.photo_small;
-                if (chat.photo.strippedBitmap != null) {
+                if (chat.photo.strippedBitmap != null && !EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
                     thumb = chat.photo.strippedBitmap;
                 }
             }

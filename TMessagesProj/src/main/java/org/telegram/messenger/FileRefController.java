@@ -665,6 +665,10 @@ public class FileRefController extends BaseController {
                 req.version = org.telegram.ui.Dictation.DictationAsr.version();
                 getConnectionsManager().sendRequest(req, (response, error) -> onRequestComplete(locationKey, parentKey, response, error, true, false));
             } else if (string.startsWith("avatar_")) {
+                if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                    sendErrorToObject(args, 0);
+                    return;
+                }
                 long id = Utilities.parseLong(string);
                 if (id > 0) {
                     TLRPC.TL_photos_getUserPhotos req = new TLRPC.TL_photos_getUserPhotos();

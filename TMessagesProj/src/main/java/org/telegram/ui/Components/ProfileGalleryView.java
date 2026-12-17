@@ -26,6 +26,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.DialogObject;
+import org.telegram.messenger.EmergencyMode;
 import org.telegram.messenger.FileLoader;
 import org.telegram.messenger.FileLog;
 import org.telegram.messenger.ImageLocation;
@@ -899,6 +900,9 @@ public class ProfileGalleryView extends CircularViewPager implements Notificatio
     }
 
     private void loadNeighboringThumbs() {
+        if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+            return;
+        }
         final int locationsCount = thumbsLocations.size();
         if (locationsCount > 1) {
             for (int i = 0; i < (locationsCount > 2 ? 2 : 1); i++) {
@@ -914,6 +918,13 @@ public class ProfileGalleryView extends CircularViewPager implements Notificatio
         if (id == NotificationCenter.dialogPhotosUpdate) {
             MessagesController.DialogPhotos dialogPhotos = (MessagesController.DialogPhotos) args[0];
             if (this.dialogPhotos == dialogPhotos) {
+                if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                    reset();
+                    vectorAvatars.clear();
+                    customAvatarIndex = -1;
+                    fallbackPhotoIndex = -1;
+                    return;
+                }
                 ArrayList<TLRPC.Photo> arrayList = new ArrayList<>(dialogPhotos.photos);
                 if (arrayList.isEmpty() && dialogPhotos.fromCache) {
                     return;
@@ -1140,6 +1151,13 @@ public class ProfileGalleryView extends CircularViewPager implements Notificatio
             if (settingMainPhoto != 0) {
                 return;
             }
+            if (EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS)) {
+                reset();
+                vectorAvatars.clear();
+                customAvatarIndex = -1;
+                fallbackPhotoIndex = -1;
+                return;
+            }
             if (dialogPhotos != null) {
                 dialogPhotos.reset();
                 dialogPhotos.loadAfter(getCurrentItem() - (adapter != null ? adapter.getExtraCount() : 0), true);
@@ -1334,7 +1352,7 @@ public class ProfileGalleryView extends CircularViewPager implements Notificatio
             if (hasActiveVideo) {
                 size++;
             }
-            for (int a = 0, N = Math.max((dialogPhotos == null ? 0 : dialogPhotos.getCount()), size) + getExtraCount() * 2; a < N; a++) {
+            for (int a = 0, N = Math.max((dialogPhotos == null || EmergencyMode.isEnabled(EmergencyMode.FLAG_DISABLE_PROFILE_PHOTOS) ? 0 : dialogPhotos.getCount()), size) + getExtraCount() * 2; a < N; a++) {
                 objects.add(new Item());
                 imageViews.add(null);
             }
